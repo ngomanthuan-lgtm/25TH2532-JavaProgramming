@@ -16,6 +16,13 @@ Repository: **25TH2532-JavaProgramming**
 - **Bài tập mở rộng**: `SinhVien_25TH2532.java` - Quản lý thông tin sinh viên bằng OOP Java.
 
 ---
+## 📌 DANH SÁCH CÁC BÀI TẬP THỰC HÀNH JAVA
+1. **Baitap1_DTB.java**: Nhập họ tên sinh viên và điểm trung bình, xuất ra màn hình.
+2. **Baitap2_ChuviDT.java**: Nhập 2 cạnh hình chữ nhật, tính chu vi, diện tích và cạnh nhỏ.
+3. **Baitap3_TheTich.java**: Nhập cạnh khối lập phương, tính thể tích.
+4. **Baitap4_BMI.java**: Tính chỉ số BMI và đánh giá tình trạng béo phì.
+5. **Baitap5_HocVien.java**: Lớp HOCVIEN (Mã, Họ tên, Năm sinh, Giới tính) với getter/setter.
+6. **Baitap6_DanhSach.java**: Quản lý danh sách học viên và tìm học viên nhiều tuổi nhất.
 
 ### 📂 CẤU TRÚC MÃ NGUỒN (SOURCE CODE)
 Tất cả các file bài tập `.java` nằm trực tiếp tại thư mục gốc của kho chứa.
